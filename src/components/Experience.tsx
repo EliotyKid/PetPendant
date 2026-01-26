@@ -1,7 +1,7 @@
 "use client"
 
 import { Environment, Float } from "@react-three/drei";
-import Coin from "./Coin";
+import Coin from "./models/Coin";
 import { useRef } from "react";
 import { Group } from "three";
 import { useGSAP } from "@gsap/react";

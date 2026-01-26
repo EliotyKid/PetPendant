@@ -175,7 +175,7 @@ export default function Home() {
         <section className="relative bg-[#0a0a0a] text-neutral-100 py-20 md:py-32 px-4 md:px-6 overflow-hidden">
       
       {/* Linha Divisória Superior (Opcional, para separar dos cards) */}
-      <div className="max-w-7xl mx-auto w-full h-[1px] bg-neutral-800 mb-16 md:mb-24" />
+      <div className="max-w-7xl mx-auto w-full h-px bg-neutral-800 mb-16 md:mb-24" />
 
       <div className="max-w-7xl mx-auto flex flex-col gap-16 md:gap-24 relative z-10">
         
