@@ -47,6 +47,8 @@ export default function CustomizePage() {
   const [chain, setChain] = useState<Chain>("rope")
   const [uploadedImage, setUploadedImage] = useState<string | null>(null)
 
+  const [customText, setCustomText] = useState("")
+
   // Input Ref
   const fileInputRef = useRef<HTMLInputElement>(null)
 
@@ -85,6 +87,7 @@ export default function CustomizePage() {
                     active={shape} 
                     material={material} 
                     image={uploadedImage}
+                    text={customText}
                 />
             </Suspense>
           </Canvas>
@@ -199,6 +202,37 @@ export default function CustomizePage() {
                 </>
               )}
             </div>
+          </div>
+
+          <div className="flex flex-col gap-4">
+            <div className="flex justify-between items-baseline">
+                <label className="text-sm font-bold uppercase tracking-widest text-neutral-500">
+                4. Back Engraving
+                </label>
+                <span className="text-xs text-neutral-600">{customText.length}/10 chars</span>
+            </div>
+            
+            <div className="relative">
+                <input 
+                    type="text" 
+                    value={customText}
+                    onChange={(e) => setCustomText(e.target.value)}
+                    maxLength={60} // Limite para caber no modelo
+                    placeholder="E.g. Love, Initials..."
+                    className="w-full bg-transparent border-b border-neutral-800 py-4 text-xl md:text-2xl font-medium text-white placeholder:text-neutral-700 focus:outline-none focus:border-indigo-500 transition-colors"
+                />
+                {customText.length > 0 && (
+                     <button 
+                        onClick={() => setCustomText("")}
+                        className="absolute right-0 top-1/2 -translate-y-1/2 p-2 text-neutral-500 hover:text-white transition-colors"
+                     >
+                        <X className="w-4 h-4" />
+                     </button>
+                )}
+            </div>
+            <p className="text-xs text-neutral-500">
+                Text will be engraved on the back of the pendant.
+            </p>
           </div>
 
           {/* 4. CHAIN */}

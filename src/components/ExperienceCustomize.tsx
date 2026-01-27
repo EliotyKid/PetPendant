@@ -15,9 +15,10 @@ interface ExperienceCustomizeProps {
   active: string;   
   material: string; 
   image: string | null;
+  text: string | null;
 }
 
-export default function ExperienceCustomize({ active, material, image }: ExperienceCustomizeProps) {
+export default function ExperienceCustomize({ active, material, image, text }: ExperienceCustomizeProps) {
   const modelsRef = useRef<(Group | null)[]>([])
 
   // ... (MANTENHA OS SEUS USEGSAP AQUI IGUAIS AO ANTERIOR) ...
@@ -63,7 +64,8 @@ export default function ExperienceCustomize({ active, material, image }: Experie
 
   const modelProps = {
     materialType: material,
-    textureUrl: image      
+    textureUrl: image,
+    engravingText: text,
   };
 
   return (
@@ -72,7 +74,7 @@ export default function ExperienceCustomize({ active, material, image }: Experie
       
       {/* 1. Reflexos (Fundamental para Ouro/Prata) */}
       {/* "city" dá bons reflexos urbanos/contraste. Reduzi a intensidade para priorizar as luzes focais */}
-      <Environment preset="city" environmentIntensity={0.6} />
+      <Environment preset="sunset" environmentIntensity={0.6} />
 
       {/* 2. Luz Ambiente Baixa (Evita sombras pretas "mortas") */}
       <ambientLight intensity={0.3} />
@@ -124,7 +126,7 @@ export default function ExperienceCustomize({ active, material, image }: Experie
 
         {/* Index 2: Rectangle */}
         <group ref={(el) => { modelsRef.current[2] = el }} scale={[0,0,0]}>
-           <Rectangle {...modelProps} scale={[.7,.7,.7]}/>
+           <Rectangle {...modelProps} scale={[.7,.7,.7]} />
         </group>
 
       </Float>
