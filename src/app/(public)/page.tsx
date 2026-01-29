@@ -82,13 +82,13 @@ export default function Home() {
               <div className="flex flex-col gap-2 md:gap-4 items-center">
                 <MaskedText delay={0}>
                    <h1 className="text-5xl md:text-8xl font-bold tracking-tighter leading-[1.1]">
-                    Timeless Treasure
+                    Eternal Bond
                   </h1>
                 </MaskedText>
                 
                 <MaskedText delay={0.2}>
                    <h1 className="text-5xl md:text-8xl font-bold text-neutral-500 tracking-tighter leading-[1.1]">
-                    From Your Pet.
+                    With Your Pet.
                   </h1>
                 </MaskedText>
               </div>
@@ -100,18 +100,17 @@ export default function Home() {
                 className="flex flex-col items-center gap-8"
               >
                 <p className="text-lg md:text-xl text-neutral-400 max-w-lg leading-relaxed">
-                  Custom-made jewelry crafted from your pet's photo. Available in gold, silver, or rose gold.
+                  Handcrafted custom jewelry from your best friend's photo. Keep them by your side forever in Gold, Silver, or Rose Gold.
                 </p>
 
                 <div className="flex flex-col md:flex-row gap-4 w-full md:w-auto">
                   <Link href="/customize">
                     <Button size="lg" className="rounded-full px-8 text-base">
-                      Customize Pendant
+                      Start Customizing
                     </Button>
                   </Link>
 
                   {/* --- BOTÃO MODIFICADO --- */}
-                  {/* Removemos o Link wrapper e usamos onClick */}
                   <Button 
                     variant="ghost" 
                     size="lg" 
@@ -152,29 +151,29 @@ export default function Home() {
         >
           <Card 
             path="/images/circle.webp"
-            title="Circle Pendant"
-            category="Classic Collection"
-            description="A timeless circular design that perfectly frames your pet's portrait."
+            title="1. Personalize"
+            category="Select the Moment"
+            description="Upload your favorite photo. Our circular design perfectly frames the face you adore."
           />
           <Card 
             invert 
             path="/images/heart.webp"
-            title="Heart Keeper"
-            category="Love Series"
-            description="Keep them close to your heart with this elegantly crafted shape."
+            title="2. We Craft"
+            category="Etched in Time"
+            description="We precision-engrave every detail, creating a tangible connection to keep close to your heart."
           />
           <Card 
             path="/images/rectangle.webp"
-            title="Modern Bar"
-            category="Geometric"
-            description="A sleek, contemporary rectangular cut for the modern pet owner."
+            title="3. You Cherish"
+            category="Forever Yours"
+            description="Delivered to your door. A sleek, modern tribute ready to keep your pet's spirit with you, always."
           />
         </section>
 
         {/* FINAL CTA */}
         <section className="relative bg-[#0a0a0a] text-neutral-100 py-20 md:py-32 px-4 md:px-6 overflow-hidden">
       
-      {/* Linha Divisória Superior (Opcional, para separar dos cards) */}
+      {/* Linha Divisória Superior */}
       <div className="max-w-7xl mx-auto w-full h-px bg-neutral-800 mb-16 md:mb-24" />
 
       <div className="max-w-7xl mx-auto flex flex-col gap-16 md:gap-24 relative z-10">
@@ -209,7 +208,7 @@ export default function Home() {
                 size="lg" 
                 className="w-full md:w-auto rounded-full h-16 md:h-20 px-10 md:px-14 text-lg md:text-2xl bg-white text-black hover:bg-neutral-200 hover:scale-105 transition-all duration-300 gap-4 group"
               >
-                Create Yours Now
+                Create My Pendant
                 <ArrowRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />
               </Button>
             </Link>
@@ -223,7 +222,7 @@ export default function Home() {
             transition={{ delay: 0.2, duration: 0.8 }}
             className="text-neutral-400 max-w-xs text-center md:text-right text-sm md:text-base leading-relaxed"
           >
-            Don't let the memory fade. Turn your favorite photo into a piece of jewelry that lasts forever.
+            Don't let the memory fade. Turn your favorite photo into a heirloom that lasts forever.
           </motion.p>
         </div>
 

@@ -105,11 +105,11 @@ export default function ExperienceCustomize({ active, material, image, text }: E
 
       {/* --- FIM DA ILUMINAÇÃO --- */}
 
-
       <OrbitControls 
         makeDefault 
         minPolarAngle={0} 
         maxPolarAngle={Math.PI / 1.5} // Impede que o usuário veja muito "por baixo"
+        enableZoom={false}
       />
       
       <Float speed={2} rotationIntensity={0.5} floatIntensity={0.5}>
